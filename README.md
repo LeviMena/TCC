@@ -12,7 +12,7 @@ A proposta é desenvolver o agente e avaliar, em testes controlados, se ele cons
 
 **Tecnologias previstas:** WhatsApp Business com a Cloud API, n8n, modelos de linguagem, Supabase e Google Agenda.
 
-**Situação:** projeto em andamento (TCC I). Há um protótipo, e a conexão com o WhatsApp Business do profissional ainda será implementada.
+**Situação:** projeto em andamento (TCC I). Há um protótipo, e a conexão com o WhatsApp Business do profissional está sendo implementada.
 
 ## Documentos
 
